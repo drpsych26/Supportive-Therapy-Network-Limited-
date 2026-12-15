@@ -35,6 +35,22 @@ Prepare:
 
 Health NZ states that these assessments inform whether access can be approved, the level of access and any conditions or mitigations. The assessments must be completed before agreements are signed and are required each time access to Health NZ-held information is sought, according to its published onboarding guidance. Confirm the current process and scope directly with Health NZ before applying.
 
+## 2A. Integrating STN with a Health NZ digital asset
+
+If STN seeks to integrate its product or service with a specific Health NZ digital asset (rather than simply seeking general supplier status), follow the separate IT vendor/developer onboarding route.
+
+Prepare for the Information Sharing Risk Assurance process:
+- identify the exact Health NZ digital asset and proposed integration;
+- complete the Information Sharing Risk Assurance Form for the organisation and integration;
+- self-assess the organisation's cyber security practices against HISO 10029.4:2025, Health Information Security Framework — Guidance for Suppliers;
+- record conflicts of interest involving STN, individuals, third parties and subcontractors;
+- document data flows, access, processing/storage/support locations, controls and any mitigations;
+- refresh the information when requesting access to a new digital asset and confirm that previous risk-assessment information remains accurate.
+
+Health NZ's supplier assessment workbook contains 44 questions covering 68 supplier framework requirements. Use the official current workbook and guidance rather than treating this summary as the assessment itself.
+
+This route is specific to an intended Health NZ digital-asset integration. It is not a general certification or approval of the STN platform, and it does not replace any Digital Services Hub assessment required for access to Health NZ-held information.
+
 ## 3. Applicable security framework
 
 Use the current Health Information Security Framework and the correct segment:
@@ -159,7 +175,7 @@ Prepare a controlled, versioned pack:
 
 ## 10. Official references
 
-- Health NZ — [Digital Services Hub onboarding assessments for health providers](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/digital-services-hub/for-health-service-providers/digital-services-hub-onboarding-assessments-for-health-providers)
+- Health NZ — [IT vendor/developer onboarding for Health NZ digital assets](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/digital-services-hub/for-it-vendors-and-developers/onboarding-to-our-digital-assets)\n- Health NZ — [Cyber security resources for health suppliers](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/cyber-security-hub/cyber-security-resources-for-suppliers)\n- Health NZ — [Digital Services Hub onboarding assessments for health providers](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/digital-services-hub/for-health-service-providers/digital-services-hub-onboarding-assessments-for-health-providers)
 - Health NZ — [How to use health data and digital standards](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/data-and-standards/health-information-standards/how-to-use-health-standards)
 - Health NZ — [Health information governance](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/data-and-standards/health-information-standards/approved-health-information-standards/information-governance)
 - Health NZ — [Health security frameworks](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/cyber-security-hub/health-security-frameworks)

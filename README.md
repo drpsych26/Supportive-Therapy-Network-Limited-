@@ -15,6 +15,7 @@ Supportive Therapy Network Limited is developing a digital mental-health platfor
 ## Legal, IP and Health NZ readiness
 
 - [Intellectual-property, copyright and licensing register](docs/legal/IP-AND-LICENSING-REGISTER.md)
+- [Website policy approval and publication register](docs/legal/WEBSITE-POLICY-APPROVAL-REGISTER.md)
 - [Health NZ / Te Whatu Ora supplier-readiness and onboarding plan](docs/compliance/HEALTH-NZ-ONBOARDING-AND-HISF-ROADMAP.md)
 
 These are working registers and readiness plans, not legal advice, instrument licences, Health NZ approval or evidence of certification.

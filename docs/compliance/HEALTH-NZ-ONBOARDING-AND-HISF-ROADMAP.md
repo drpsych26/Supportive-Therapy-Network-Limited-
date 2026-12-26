@@ -193,19 +193,35 @@ Before any live client or Health NZ data is processed, require evidence for:
 9. an approved retention schedule that distinguishes statutory minimums from contractual and operational retention;
 10. an exact-candidate clinical safety case, licensed instruments, human review, accessibility, security test, backup/restore and release sign-off.
 
-## 10. Current STN status
+## 10. Current STN status — evidence-based gap register
 
-| Area | Status |
-|---|---|
-| Azure tenant/subscription and resources | Not independently authenticated or inventoried in this execution |
-| Backend code foundation | Exists in assessment repository; not evidence of live deployment |
-| Clinician identity/RBAC | Design and code foundation present; production IdP and tenant operation not verified |
-| Managed database | No live managed PostgreSQL deployment verified |
-| HISO control assessment | Not completed or independently evidenced |
-| Privacy Impact Assessment | Not approved for an exact deployed environment |
-| Health NZ Digital Services Hub assessments | Not submitted/approved in the evidence available |
-| Health NZ data access or integration agreement | Not evidenced |
-| Clinical approval / exact release | Not approved for production use |
+This status is based on the repository evidence and supplied production/deployment requirements inspected on 26 December 2026. It is not a formal audit, legal opinion, certification or proof of compliance. A framework being listed in this roadmap does not mean its controls have been implemented.
+
+| Requirement / control domain | Current evidence status | Gap / next evidence required |
+|---|---|---|
+| Privacy Act 2020 and HIPC 2020 | <strong>Mapped in this roadmap</strong>; production PIA and exact-environment approval are not evidenced. | Approve PIA, data inventory, purpose/necessity, notices, access/correction, disclosure, processor and overseas-access controls. |
+| HIPC Rule 3A / indirect collection | <strong>Mapped in this roadmap</strong>; operational workflow and test evidence not verified. | Implement notice/exception handling for indirect collection from 1 May 2026; test provenance, notice, timing and exception recording. |
+| HDC Code / consumer rights | <strong>Mapped in this roadmap</strong>; production service procedures and UAT not verified. | Evidence rights information, effective communication, informed consent, support-person choice, complaints, continuity and appropriate care processes. |
+| HPCA registration and scope | Clinician identity/API code foundation exists; production registration/scope verification not evidenced. | Verify current registration, practising status, scope and conditions for every clinician; enforce role and scope boundaries server-side. |
+| Health and Disability Services (Safety) Act / NZS 8134:2021 | Service-category applicability not yet determined. | Obtain a written service-model/certification determination. If a covered service is provided, complete certification and applicable standard evidence before operating. |
+| Health information retention | No approved STN retention schedule or enforced disposal evidence located. | Determine which statutory retention provisions apply to STN's provider category; approve a record-class schedule, legal holds and deletion/backup disposal controls. |
+| Mental Health Act transition | New Mental Health Act 2026 is recorded as commencing 1 July 2028; no statutory compulsory-care feature is approved or evidenced. | Keep statutory compulsory assessment/treatment decisions out of automated app logic. Complete legal/clinical transition review before 2028 if in scope. |
+| Medical-device / WAND classification | No written New Zealand regulatory classification opinion for the exact software intended purpose located. | Obtain legal/regulatory classification for diagnostic screening, scoring and decision-support claims; determine sponsor and WAND obligations if applicable. |
+| Māori data governance / Te Tiriti | Principles recorded; no documented Māori partnership, engagement or data-governance approval located. | Establish appropriate Māori governance and engagement for the actual data, service and partnership context; record stewardship and decision rights. |
+| HISO 10029:2022 / HISO 10029.4:2025 supplier controls | Framework identified; supplier self-assessment and control evidence pack not completed. | Complete the current Health NZ supplier assessment (44 questions / 68 requirements), map evidence/owners/maturity and close gaps. |
+| Health NZ standards / SNOMED CT / NHI / APIs | No authorised Health NZ data access, NHI access or live integration verified. | Obtain written Health NZ integration scope and access approval before using national identifiers, terminology services or Health NZ data. |
+| Azure tenant/subscription and resources | Not independently authenticated or inventoried in this execution. | Verify tenant/subscription ownership, region, data residency, administrator access, secrets, logs, backup and subprocessors. |
+| Backend and persistence | Backend code foundation and staging contract exist; no live managed PostgreSQL deployment verified. | Deploy approved managed persistence only after architecture, residency, privacy, security and operational approvals. |
+| Clinician identity/RBAC | Design and code foundation present; production IdP, MFA, tenant isolation and access reviews not verified. | Complete approved OIDC/JWT verifier, MFA, RBAC, server-side authorisation, joiner/mover/leaver and privileged access controls. |
+| Audit, consent, access/correction and breach response | Requirements are documented; end-to-end production control evidence not verified. | Implement immutable audit, consent/version records, rights workflows, incident playbooks and tested notifiable-breach escalation. |
+| Clinical safety, instruments and exact candidate | Owner reports external approvals are held in controlled records; candidate-specific signed evidence, credentials, instrument licences and exact version mapping are not independently indexed here. | Record controlled evidence against the exact release candidate; complete clinical safety case, instrument-by-instrument permission, UAT and registered-clinician sign-off. |
+| Security, backup/restore and production operations | No current independent penetration-test closure, production backup/restore test or live incident/continuity test evidenced. | Complete independent security testing, remediation, restore/DR exercises, monitoring, alerting and operational readiness. |
+
+### Overall New Zealand readiness conclusion
+
+The website's public DNS, TLS, redirects and inbound ImprovMX alias routing have been verified separately; that does not establish clinical-platform compliance. The supplied production requirements and deployment checklist continue to classify the browser build as a demonstration/staging system until the identity, persistence, audit, privacy, clinical safety, security, backup/restore and governance controls above are evidenced for an exact release candidate.
+
+Do not claim STN is HISO-conformant, Health NZ-approved, certified under NZS 8134, authorised to access NHI/Health NZ data, or legally cleared as a medical device until the relevant assessment and written decision exist.
 
 ## 11. Official references
 

@@ -2,7 +2,7 @@
 
 **Status:** Readiness plan only. This is not Health New Zealand approval, certification, procurement acceptance, a data-access authorisation or a contract.  
 **Jurisdiction:** Aotearoa New Zealand  
-**Last updated:** 16 December 2026
+**Last updated:** 26 December 2026
 
 ## 1. What approval is actually being sought
 
@@ -159,7 +159,41 @@ Prepare a controlled, versioned pack:
 13. support, service levels, business continuity and exit/data portability plan;
 14. named accountable contacts and insurance/contracting information where required.
 
-## 9. Current STN status
+## 9. New Zealand legislation and health-system applicability map — 26 December 2026
+
+This is an engineering and procurement applicability map, not a legal opinion or a declaration that STN is compliant. Applicability depends on the actual legal entity, service model, provider status, intended use, data flows, contracts and users. STN's New Zealand lawyer and relevant clinical/privacy leads must confirm the final interpretation.
+
+| Instrument / framework | Applicability to STN | Required design / evidence action |
+|---|---|---|
+| Privacy Act 2020 | Applies to personal information held by STN. | Maintain privacy officer, data inventory, purpose/necessity, notices, access/correction, retention/disposal, safeguards, processor contracts, overseas disclosure assessment and breach response. |
+| Health Information Privacy Code 2020 (consolidated version in force 1 May 2026) | Applies where STN is a health agency handling identifiable health information. | Map Rules 1–13 to the real collection, use, storage, access, disclosure and retention workflows. Rule 3A applies to indirect collection from 1 May 2026 unless an exception applies; record source, notice, exception and timing. Do not rely on the pre-May 2026 notice model. |
+| Privacy Amendment Act 2025 / IPP 3A | The relevant indirect-collection amendment commenced 1 May 2026 and is reflected in HIPC Rule 3A. | Add direct and indirect collection paths to the PIA and test notice/exception handling. |
+| Health and Disability Commissioner Act 1994 and Code of Health and Disability Services Consumers' Rights Regulations 1996 | Applies to providers of health and disability services; the Code imposes duties on providers regardless of whether the service is paid. | Map consumer rights to service operations: respect, privacy, freedom from coercion, dignity, appropriate standards, effective communication, information, informed choice/consent, support persons, complaints and continuity. The app must support, not replace, provider duties. |
+| Health Practitioners Competence Assurance Act 2003 | Applies to practitioners regulated under the Act and their scopes of practice; not a blanket software certification. | Verify each regulated clinician's current registration, scope, practising status and conditions before granting clinical privileges. Enforce role/scope boundaries and human accountability for clinical decisions. |
+| Health and Disability Services (Safety) Act 2001 and Ngā Paerewa NZS 8134:2021 | Conditional on the service types and provider category. The Ministry identifies categories including mental health, residential addiction, disability, hospice, inpatient, age-related residential care, fertility and primary birthing services. Do not assume every independent outpatient practice has the same certification duty. | Obtain a written service-category and certification applicability determination. If STN provides a covered service, confirm certification, scope, audit and standard requirements before operating. |
+| Health (Retention of Health Information) Regulations 1996 | The 10-year minimum in regulations 5–6 applies to the provider categories defined in regulation 4; it is not safe to state that the same statutory minimum automatically applies to every organisation or record. | Obtain legal advice on STN's provider category and records. Configure a documented retention schedule by record class, statutory basis, contractual requirements, legal hold and disposal rules. Do not hard-code a universal 10-year period without that determination. |
+| Mental Health (Compulsory Assessment and Treatment) Act 1992 / Mental Health Act 2026 | The 1992 Act remains the operative compulsory-treatment statute until the new Mental Health Act 2026 commences on 1 July 2028, subject to the limited early commencement specified in section 2(2). | Do not implement compulsory assessment, status, detention or treatment powers as automated app decisions. Map current statutory pathways only if STN is authorised to deliver them. Plan a controlled legal/clinical review before the 2028 transition. |
+| Medicines Act 1981 and Medicines (Database of Medical Devices) Regulations 2003 / Medsafe WAND | Product classification depends on intended purpose and statutory definitions. WAND notification is not Medsafe approval. The regulatory position for standalone software must not be inferred from overseas law. | Obtain a New Zealand regulatory/legal classification opinion for the exact intended purpose, claims, diagnostic/scoring functions and supply model. If the product is a medical device within the NZ regime, identify sponsor/manufacturer/importer obligations and WAND notification requirements. |
+| Pae Ora (Healthy Futures) Act 2022, Te Tiriti o Waitangi and Māori Data Governance | Relevant to health-system relationships, equity, Māori participation and governance of Māori health data; contractual and public-sector expectations may add obligations. | Establish meaningful Māori partnership and governance for Māori data across design, collection, access, sharing, use, storage and disposal. Document authority, purpose, stewardship, collective interests, equity impacts and engagement; do not treat privacy consent alone as a complete Māori data-governance model. |
+| HISO 10029:2022 HISF and HISO 10029.4:2025 supplier guidance | Health-sector security expectations; supplier guidance is relevant where STN supplies software/services or subcontractors to the health sector. Health NZ supplier assessment is not itself a statutory certification. | Complete the current supplier self-assessment (44 questions / 68 requirements), control evidence, maturity assessment, subcontractor map, incident response, continuity and assurance pack. Confirm the correct organisational segment and any customer-specific contract requirements. |
+| Health NZ digital standards, SNOMED CT, National Health Index (NHI), approved APIs and Digital Services Hub | Required or expected for particular Health NZ digital services and integrations; no general NHI access arises from building software. | Obtain written integration scope and authorisation before using NHI, national terminology services or Health NZ data. Use current HISO standards, approved APIs, identity and security patterns only within the approved integration environment. |
+| Copyright Act 1994 and assessment-instrument licences | Applies to source materials and third-party instrument content; publishers may impose separate licence conditions. | Maintain an instrument-by-instrument register with owner, version, permitted use, scoring/derivative rights, user limits, evidence and expiry. Keep unlicensed item text out of production. |
+
+### Legal and system-specific release tests
+
+Before any live client or Health NZ data is processed, require evidence for:
+1. a signed-off service and intended-purpose statement, including whether STN is a health agency, service provider, supplier, or more than one;
+2. a privacy impact assessment covering direct and indirect collection, Rule 3A, processors, overseas access, retention, rights requests and notifiable-breach response;
+3. a named privacy officer and documented 24/7 incident escalation route appropriate to the service;
+4. clinician registration/scope verification, clinical governance, consumer rights and complaint handling;
+5. the correct certification determination under the Health and Disability Services (Safety) Act and NZS 8134:2021, where applicable;
+6. a written New Zealand medical-device / software regulatory classification decision for the exact product claims and intended purpose;
+7. HISO 10029.4 supplier assessment and evidence for all applicable controls;
+8. Māori data governance and engagement appropriate to the actual data and partnership context;
+9. an approved retention schedule that distinguishes statutory minimums from contractual and operational retention;
+10. an exact-candidate clinical safety case, licensed instruments, human review, accessibility, security test, backup/restore and release sign-off.
+
+## 10. Current STN status
 
 | Area | Status |
 |---|---|
@@ -173,7 +207,7 @@ Prepare a controlled, versioned pack:
 | Health NZ data access or integration agreement | Not evidenced |
 | Clinical approval / exact release | Not approved for production use |
 
-## 10. Official references
+## 11. Official references
 
 - Health NZ — [IT vendor/developer onboarding for Health NZ digital assets](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/digital-services-hub/for-it-vendors-and-developers/onboarding-to-our-digital-assets)\n- Health NZ — [Cyber security resources for health suppliers](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/cyber-security-hub/cyber-security-resources-for-suppliers)\n- Health NZ — [Digital Services Hub onboarding assessments for health providers](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/digital-services-hub/for-health-service-providers/digital-services-hub-onboarding-assessments-for-health-providers)
 - Health NZ — [How to use health data and digital standards](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/data-and-standards/health-information-standards/how-to-use-health-standards)
@@ -181,5 +215,19 @@ Prepare a controlled, versioned pack:
 - Health NZ — [Health security frameworks](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/cyber-security-hub/health-security-frameworks)
 - Office of the Privacy Commissioner — [Health Information Privacy Code 2020, current version](https://www.privacy.org.nz/privacy-principles/codes-of-practice/health-information-privacy-code-2020/)
 - Office of the Privacy Commissioner — [HIPC Rule 3A guidance](https://www.privacy.org.nz/resources-and-learning/a-z-topics/ipp3a/hipc-rule-3a/)
+- Office of the Privacy Commissioner — [Health Information Privacy Code 2020, in force 1 May 2026](https://www.privacy.org.nz/privacy-principles/codes-of-practice/health-information-privacy-code-2020/health-information-privacy-code-2020-in-force-1-may-2026/)
+- Office of the Privacy Commissioner — [Notifiable privacy breach guidance](https://www.privacy.org.nz/resources-and-learning/knowledge-base/view/536/)
+- New Zealand Legislation — [Health Practitioners Competence Assurance Act 2003](https://www.legislation.govt.nz/act/public/2003/0048/latest/whole.html)
+- New Zealand Legislation — [Health and Disability Services (Safety) Act 2001](https://www.legislation.govt.nz/act/public/2001/93/en/latest/)
+- Ministry of Health — [Ngā Paerewa NZS 8134:2021](https://www.health.govt.nz/regulation-legislation/certification-of-health-care-services/services-standard)
+- New Zealand Legislation — [Health (Retention of Health Information) Regulations 1996](https://www.legislation.govt.nz/regulation/public/1996/0343/latest/whole.html)
+- New Zealand Legislation — [Mental Health Act 2026](https://www.legislation.govt.nz/act/public/2026/44/en/latest/)
+- Ministry of Health — [Replacing the Mental Health Act](https://www.health.govt.nz/regulation-legislation/mental-health-and-addiction/repealing-and-replacing-the-mental-health-act)
+- Health & Disability Commissioner — [Code of Health and Disability Services Consumers' Rights](https://www.hdc.org.nz/your-rights/about-the-code/code-of-health-and-disability-services-consumers-rights/)
+- Medsafe — [Medical device definitions](https://www.medsafe.govt.nz/Regulatory/DevicesNew/1Definition.asp)
+- New Zealand Legislation — [Medicines (Database of Medical Devices) Regulations 2003](https://www.legislation.govt.nz/regulation/public/2003/0325/latest/whole.html)
+- Medsafe — [WAND database explanation](https://www.medsafe.govt.nz/regulatory/devicesnew/3-2Explanation.asp)
+- Health NZ — [Information sharing and Māori data governance](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/information-sharing-security-awareness)
+- Health NZ — [HISO health information standards and interoperability](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/data-and-standards/health-information-standards/how-to-use-health-standards)
 
 **Do not describe STN as Health NZ-approved, Te Whatu Ora-authorised, HISO-certified or approved to access national health data unless the relevant written decision and exact scope have been received and verified.**

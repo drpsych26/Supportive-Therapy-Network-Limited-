@@ -18,7 +18,7 @@ Supportive Therapy Network Limited is developing a digital mental-health platfor
 - [Website policy approval and publication register](docs/legal/WEBSITE-POLICY-APPROVAL-REGISTER.md)
 - [Health NZ / Te Whatu Ora supplier-readiness and onboarding plan](docs/compliance/HEALTH-NZ-ONBOARDING-AND-HISF-ROADMAP.md)
 
-These are working registers and readiness plans, not legal advice, instrument licences, Health NZ approval or evidence of certification. The Health NZ roadmap was updated on 26 December 2026 with a New Zealand applicability map covering the current Health Information Privacy Code (including Rule 3A), HDC consumer rights, practitioner registration/scope, conditional NZS 8134 certification, health-record retention scope, the Mental Health Act 2026 transition, medical-device/WAND classification, Māori data governance and HISO supplier controls.
+These are working registers and readiness plans, not legal advice, instrument licences, Health NZ approval or evidence of certification. The Health NZ roadmap was updated on 26 December 2026 with a New Zealand applicability map and evidence-based gap register covering the current Health Information Privacy Code (including Rule 3A), HDC consumer rights, practitioner registration/scope, conditional NZS 8134 certification, health-record retention scope, the Mental Health Act 2026 transition, medical-device/WAND classification, Māori data governance, HISO supplier controls and the exact outstanding implementation evidence.
 
 ## Governance records
 

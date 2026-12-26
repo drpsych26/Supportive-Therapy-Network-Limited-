@@ -48,3 +48,20 @@ The current application release gate is maintained in the assessment repository:
 - Keep public website content separate from the clinical application and governance repository.
 
 **Repository status:** public. Treat every committed file as publicly accessible.
+
+
+## Repository reconciliation — 26 December 2026
+
+The three canonical STN repositories were inspected on 26 December 2026:
+
+| Repository | Visibility | Default branch | Inspected branch protection | Open PRs |
+|---|---|---|---|---:|
+| [STN-Website](https://github.com/drpsych26/STN-Website) | Public | `main` | Not protected; no required checks | 0 |
+| [STN-Assessment-Application-](https://github.com/drpsych26/STN-Assessment-Application-) | Private | `main` | Not protected; no required checks | 12 |
+| [Supportive-Therapy-Network-Limited-](https://github.com/drpsych26/Supportive-Therapy-Network-Limited-) | Public | `main` | Not protected; no required checks | 0 |
+
+The assessment repository has twelve open PRs and no submitted review records were returned for those PRs at inspection. The year-end evidence snapshot is being maintained in its README and release-readiness register. The website's latest inspected Pages workflow succeeded on 15 December 2026, but that does not establish current public DNS, TLS, redirects or contact-form delivery. The application remains synthetic-data-only and production release is not authorised by repository evidence.
+
+**Governance finding:** all three canonical STN default branches were reported unprotected by the GitHub branch API at inspection. Required status-check enforcement was off. This is an outstanding governance risk; it is not permission to bypass review. Configure branch protection only through the authorised repository governance process, with required checks selected after validating their exact names and scope.
+
+The additional accessible repositories `Hendriks-company-android` and `ediabaslib` are not listed as canonical STN repositories here. Their current status is recorded separately in the year-end execution audit.
